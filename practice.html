@@ -35,6 +35,50 @@
       <p>Consistent 20-minute daily sessions will help you improve more than a two-hour weekend session. Record your weekly practice focus below or request a tutorial for a song you want to learn.</p>
 
       <figure>
-        <img src="chord-guitar.jpg" alt="Fingers fretting an open chord on the fretboard of an acoustic guitar" width="900" height="500">
+        <img src="guitar-practice.jpg" alt="Laptop with music sheet open, a drink, and an electric guitar all resting on a bed" width="900" height="500">
         <figcaption>Keep your fingers arched, placing only your fingertips on the strings so the sound is clear without any buzzing.</figcaption>
       </figure>
+
+      <h2>Submit Your Practice Entry</h2>
+      <form class="practice form" action="#" method="post">
+        <div class="form-group">
+          <label for="player-name">Player Full Name:</label>
+          <input type="text" id="player name" name="player_name" placeholder="e.g., Jordan Taylor" required>
+        </div>
+
+        <div class="form-group">
+          <label for="player-email">Email Address:</label>
+          <input type="email" id="player-email" name="player_email" placeholder="jordan@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="skill-level">Current Experience Level:</label>
+          <select id="skill-level" name="skill_level">
+            <option value="beginner">Absolute Beginner (0&ndash;3 Months)</option>
+            <option value="novice">Novice (0&ndash;12 Months)</option>
+            <option value="intermediate">Intermediate (0&ndash;3 Years)</option>
+            <option value="advanced">Advanced (3+ Years)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="practice-minutes">Minutes Practiced This Week:</label>
+          <label type="number" id="practice-minutes" name="practice_minutes" min="5" max="1000" value="60" required>
+        </div>
+
+        <div class="form-group">
+          <label for="practice-notes">Practice Notes or Song Tutorial Request:</label>
+          <textarea id="practice-notes" name="practice_notes" rows="4" placeholder="Share what cords you practiced or a song you would like us to cover..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Log Practice Session</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Strings &amp; Strums Guitar Hub. All rights reserved.</p>
+    <p>External Resource: <a href="https://www.ultimate-guitar.com/" target="_blank" rel="noopener noreferrer">Find Chord Sheets and Guitar Tabs on Ultimate Guitar</a></p>
+  </footer>
+</body>
+</html>
